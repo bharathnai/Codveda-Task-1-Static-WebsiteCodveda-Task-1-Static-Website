@@ -1,0 +1,82 @@
+:root {
+  --primary: #1f5eff;
+  --secondary: #0f172a;
+}
+
+@media (max-width: 900px) {
+  .grid-two,
+  .about-grid,
+  .contact-grid,
+  .services-grid,
+  .feature-grid,
+  .testimonial-grid,
+  .team-grid,
+  .stats-grid,
+  .pricing-grid,
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    right: 1rem;
+    left: 1rem;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    background: var(--white);
+    padding: 1rem;
+    border-radius: 16px;
+    box-shadow: 0 18px 35px rgba(15, 23, 42, 0.1);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .grid-two,
+  .about-grid,
+  .contact-grid,
+  .services-grid,
+  .feature-grid,
+  .testimonial-grid,
+  .team-grid,
+  .stats-grid,
+  .pricing-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 76vh;
+  }
+
+  .section {
+    padding: 4rem 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .nav-wrap {
+    padding: 0.9rem 0;
+  }
+}
